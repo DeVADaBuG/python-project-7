@@ -1,3 +1,1 @@
-# python-project-7
-
-Automated repository creation.
+# image-filter-tool\n\nA digital image processing script employing the Pillow library to programmatically apply stylistic visual filters like sepia and grayscale.\n
